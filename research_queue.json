@@ -1,0 +1,17 @@
+{
+  "id": "E21",
+  "script": "e21_independence.py",
+  "args": [
+    "--steps",
+    "1000",
+    "--seeds",
+    "3",
+    "--seed-start",
+    "90",
+    "--threads",
+    "2",
+    "--output",
+    "results/E21.jsonl"
+  ],
+  "output": "results/E21.jsonl"
+}
