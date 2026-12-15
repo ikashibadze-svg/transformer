@@ -1,17 +1,17 @@
 {
-  "id": "E21",
-  "script": "e21_independence.py",
+  "id": "E22",
+  "script": "e22_relation_transfer.py",
   "args": [
     "--steps",
     "1000",
     "--seeds",
     "3",
     "--seed-start",
-    "90",
+    "100",
     "--threads",
     "2",
     "--output",
-    "results/E21.jsonl"
+    "results/E22.jsonl"
   ],
-  "output": "results/E21.jsonl"
+  "output": "results/E22.jsonl"
 }
