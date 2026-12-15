@@ -1,17 +1,17 @@
 {
-  "id": "E24",
-  "script": "e24_sparse_closure.py",
+  "id": "E25",
+  "script": "e25_lexical_transfer.py",
   "args": [
     "--steps",
-    "1000",
+    "600",
     "--seeds",
     "3",
     "--seed-start",
-    "300",
+    "400",
     "--threads",
     "2",
     "--output",
-    "results/E24.jsonl"
+    "results/E25.jsonl"
   ],
-  "output": "results/E24.jsonl"
+  "output": "results/E25.jsonl"
 }
