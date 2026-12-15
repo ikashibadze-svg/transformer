@@ -1,17 +1,17 @@
 {
-  "id": "E32",
-  "script": "e32_local_residual.py",
+  "id": "E33",
+  "script": "e33_compiled_prior.py",
   "args": [
     "--steps",
     "1000",
     "--seeds",
     "3",
     "--seed-start",
-    "1100",
+    "1200",
     "--threads",
     "2",
     "--output",
-    "results/E32.jsonl"
+    "results/E33.jsonl"
   ],
-  "output": "results/E32.jsonl"
+  "output": "results/E33.jsonl"
 }
