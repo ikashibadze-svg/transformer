@@ -1,0 +1,49 @@
+name: CON Research
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - research_queue.json
+      - .github/workflows/research.yml
+permissions:
+  contents: write
+concurrency:
+  group: con-research
+  cancel-in-progress: false
+jobs:
+  experiment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Execute queue
+        run: |
+          mkdir -p results
+          python - <<'PY'
+          import json, subprocess, sys, pathlib, re
+          q=json.load(open('research_queue.json'))
+          assert re.fullmatch(r'E[0-9]+(?:_[0-9]+)?',q['id'])
+          assert re.fullmatch(r'e[0-9][a-zA-Z0-9_]*\.py',q['script'])
+          assert q['output']=='results/'+q['id']+'.jsonl'
+          if pathlib.Path(q['output']).exists():
+              print('Already completed');sys.exit(0)
+          subprocess.run([sys.executable,'-u',q['script'],*q['args']],check=True,timeout=720)
+          rows=[json.loads(l) for l in open(q['output'])]
+          assert rows
+          if q['id']=='E21':
+              assert sum(r.get('kind')=='final_test' for r in rows)==3
+          PY
+      - name: Publish results
+        run: |
+          git config user.name "CON Research Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish research results"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
