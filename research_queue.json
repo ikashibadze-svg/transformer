@@ -1,17 +1,17 @@
 {
-  "id": "E29",
-  "script": "e29_recurring_relations.py",
+  "id": "E30",
+  "script": "e30_capacity_substitution.py",
   "args": [
     "--steps",
     "1000",
     "--seeds",
     "3",
     "--seed-start",
-    "800",
+    "900",
     "--threads",
     "2",
     "--output",
-    "results/E29.jsonl"
+    "results/E30.jsonl"
   ],
-  "output": "results/E29.jsonl"
+  "output": "results/E30.jsonl"
 }
