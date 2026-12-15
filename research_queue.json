@@ -1,17 +1,17 @@
 {
-  "id": "E26",
-  "script": "e26_adaptive_prior.py",
+  "id": "E27",
+  "script": "e27_crossfit_prior.py",
   "args": [
     "--steps",
     "1000",
     "--seeds",
     "3",
     "--seed-start",
-    "500",
+    "600",
     "--threads",
     "2",
     "--output",
-    "results/E26.jsonl"
+    "results/E27.jsonl"
   ],
-  "output": "results/E26.jsonl"
+  "output": "results/E27.jsonl"
 }
