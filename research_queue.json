@@ -1,17 +1,17 @@
 {
-  "id": "E25",
-  "script": "e25_lexical_transfer.py",
+  "id": "E26",
+  "script": "e26_adaptive_prior.py",
   "args": [
     "--steps",
-    "600",
+    "1000",
     "--seeds",
     "3",
     "--seed-start",
-    "400",
+    "500",
     "--threads",
     "2",
     "--output",
-    "results/E25.jsonl"
+    "results/E26.jsonl"
   ],
-  "output": "results/E25.jsonl"
+  "output": "results/E26.jsonl"
 }
