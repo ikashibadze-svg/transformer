@@ -1,17 +1,17 @@
 {
-  "id": "E22",
-  "script": "e22_relation_transfer.py",
+  "id": "E23",
+  "script": "e23_residual_prior.py",
   "args": [
     "--steps",
     "1000",
     "--seeds",
     "3",
     "--seed-start",
-    "100",
+    "200",
     "--threads",
     "2",
     "--output",
-    "results/E22.jsonl"
+    "results/E23.jsonl"
   ],
-  "output": "results/E22.jsonl"
+  "output": "results/E23.jsonl"
 }
