@@ -1,17 +1,17 @@
 {
-  "id": "E28",
-  "script": "e28_support_calibration.py",
+  "id": "E29",
+  "script": "e29_recurring_relations.py",
   "args": [
     "--steps",
     "1000",
     "--seeds",
     "3",
     "--seed-start",
-    "700",
+    "800",
     "--threads",
     "2",
     "--output",
-    "results/E28.jsonl"
+    "results/E29.jsonl"
   ],
-  "output": "results/E28.jsonl"
+  "output": "results/E29.jsonl"
 }
