@@ -1,17 +1,17 @@
 {
-  "id": "E31",
-  "script": "e31_packed_prior.py",
+  "id": "E32",
+  "script": "e32_local_residual.py",
   "args": [
     "--steps",
     "1000",
     "--seeds",
     "3",
     "--seed-start",
-    "1000",
+    "1100",
     "--threads",
     "2",
     "--output",
-    "results/E31.jsonl"
+    "results/E32.jsonl"
   ],
-  "output": "results/E31.jsonl"
+  "output": "results/E32.jsonl"
 }
