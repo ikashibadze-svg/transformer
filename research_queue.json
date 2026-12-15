@@ -1,17 +1,17 @@
 {
-  "id": "E23",
-  "script": "e23_residual_prior.py",
+  "id": "E24",
+  "script": "e24_sparse_closure.py",
   "args": [
     "--steps",
     "1000",
     "--seeds",
     "3",
     "--seed-start",
-    "200",
+    "300",
     "--threads",
     "2",
     "--output",
-    "results/E23.jsonl"
+    "results/E24.jsonl"
   ],
-  "output": "results/E23.jsonl"
+  "output": "results/E24.jsonl"
 }
