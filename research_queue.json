@@ -1,17 +1,17 @@
 {
-  "id": "E30",
-  "script": "e30_capacity_substitution.py",
+  "id": "E31",
+  "script": "e31_packed_prior.py",
   "args": [
     "--steps",
     "1000",
     "--seeds",
     "3",
     "--seed-start",
-    "900",
+    "1000",
     "--threads",
     "2",
     "--output",
-    "results/E30.jsonl"
+    "results/E31.jsonl"
   ],
-  "output": "results/E30.jsonl"
+  "output": "results/E31.jsonl"
 }
