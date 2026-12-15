@@ -1,17 +1,17 @@
 {
-  "id": "E27",
-  "script": "e27_crossfit_prior.py",
+  "id": "E28",
+  "script": "e28_support_calibration.py",
   "args": [
     "--steps",
     "1000",
     "--seeds",
     "3",
     "--seed-start",
-    "600",
+    "700",
     "--threads",
     "2",
     "--output",
-    "results/E27.jsonl"
+    "results/E28.jsonl"
   ],
-  "output": "results/E27.jsonl"
+  "output": "results/E28.jsonl"
 }
